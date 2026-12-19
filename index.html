@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Anjusha B S — Python Full Stack Developer based in Trivandrum, Kerala, India. Editorial portfolio showcasing projects, education, and work process."
+  />
+  <title>Anjusha B S — Python Full Stack Developer</title>
+
+  <!-- Modern Condensed Display + Clean Sans & Mono Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle ambient red vignette glow -->
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <!-- ========================
+       EDITORIAL NAVIGATION
+       ======================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Anjusha B S Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">ANJUSHA B S</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="toggle-bar"></span>
+        <span class="toggle-bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education-skills" class="nav-link">Education &amp; Skills</a></li>
+          <li><a href="#process" class="nav-link">Process</a></li>
+          <li><a href="#contact" class="nav-link nav-link-accent">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================
+         SECTION 1: HERO / INTRODUCTION
+         ======================== -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <!-- Left Content Column -->
+        <div class="hero-copy">
+          <p class="hero-hello reveal-hero">HELLO, I'M</p>
+          <h1 class="hero-name reveal-hero">ANJUSHA B S</h1>
+          <h2 class="hero-role reveal-hero">PYTHON FULL STACK DEVELOPER</h2>
+
+          <p class="hero-intro reveal-hero">
+            Building meaningful digital experiences through Python, web technologies and
+            problem-solving.
+          </p>
+
+          <div class="hero-actions reveal-hero">
+            <a href="#projects" class="btn btn-red">
+              <span>VIEW PROJECTS</span>
+              <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-outline">CONTACT ME</a>
+          </div>
+        </div>
+
+        <!-- Right Portrait Column -->
+        <div class="hero-portrait-column">
+          <div class="portrait-frame reveal-portrait">
+            <div class="portrait-media">
+              <img
+                src="image.png"
+                alt="Portrait of Anjusha B S, Python Full Stack Developer"
+                class="portrait-img"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         SECTION 2: SELECTED PROJECTS
+         ======================== -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-left">
+            <span class="section-eyebrow">01 / SELECTED PROJECTS</span>
+            <h2 class="section-heading">SELECTED PROJECTS</h2>
+          </div>
+          <p class="section-lead">
+            Backend applications built with Python, Django, and Django REST Framework.
+          </p>
+        </div>
+
+        <div class="projects-showcase" id="projectsShowcase">
+          <!-- Project 01: Cakes Project -->
+          <article class="project-card reveal-stagger">
+            <div class="project-visual project-visual-media">
+              <img
+                src="cakes.png"
+                alt="Cakes Project dark editorial backend cover"
+                class="project-thumb"
+              />
+              <div class="project-visual-overlay" aria-hidden="true"></div>
+              <span class="project-number">01</span>
+              <span class="project-badge">BACKEND DEVELOPMENT</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span>01</span>
+                <span class="meta-divider">/</span>
+                <span>BACKEND DEVELOPMENT</span>
+              </div>
+
+              <h3 class="project-title">Cakes Project</h3>
+
+              <p class="project-desc">
+                A backend project for a cakes website built with Python, Django, and Django REST
+                Framework.
+              </p>
+
+              <div class="project-tags">
+                <span>Python</span>
+                <span>Django</span>
+                <span>Django REST Framework</span>
+              </div>
+
+              <div class="project-actions">
+                <a
+                  href="https://github.com/anjusha25/Cakes---Project"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-red btn-sm"
+                >
+                  <svg class="btn-github-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                  </svg>
+                  <span>View Backend Code</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02: Project Planner -->
+          <article class="project-card reveal-stagger">
+            <div class="project-visual project-visual-media">
+              <img
+                src="project-planner.png"
+                alt="Project Planner dark editorial backend workflow cover"
+                class="project-thumb"
+              />
+              <div class="project-visual-overlay" aria-hidden="true"></div>
+              <span class="project-number">02</span>
+              <span class="project-badge">BACKEND DEVELOPMENT</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span>02</span>
+                <span class="meta-divider">/</span>
+                <span>BACKEND DEVELOPMENT</span>
+              </div>
+
+              <h3 class="project-title">Project Planner</h3>
+
+              <p class="project-desc">
+                A backend project involving project management, task management,
+                coordinator/developer roles, and developer assignment.
+              </p>
+
+              <ul class="project-features" aria-label="Project Planner Features">
+                <li>Project and task management</li>
+                <li>Coordinator and developer roles</li>
+                <li>Developer assignment</li>
+                <li>Task filtering</li>
+                <li>REST API development</li>
+              </ul>
+
+              <div class="project-tags">
+                <span>Python</span>
+                <span>Django</span>
+                <span>Django REST Framework</span>
+              </div>
+
+              <div class="project-actions">
+                <a
+                  href="https://github.com/anjusha25/Project-Planner"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-red btn-sm"
+                >
+                  <svg class="btn-github-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                  </svg>
+                  <span>View Source Code</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         SECTION 3: EDUCATION & SKILLS
+         ======================== -->
+    <section class="section edu-skills-section" id="education-skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-left">
+            <span class="section-eyebrow">02 / CREDENTIALS &amp; CAPABILITIES</span>
+            <h2 class="section-heading">EDUCATION &amp; SKILLS</h2>
+          </div>
+        </div>
+
+        <div class="two-col-grid">
+          <!-- Left Side: Education -->
+          <div class="col-block reveal">
+            <h3 class="col-label">EDUCATION</h3>
+
+            <div class="edu-list">
+              <article class="edu-item">
+                <div class="edu-top">
+                  <h4>MSc Physics (Electronics)</h4>
+                </div>
+                <p class="edu-meta">University of Kerala &nbsp;|&nbsp; 2023–2025</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Right Side: Skills -->
+          <div class="col-block reveal">
+            <h3 class="col-label">TECHNICAL SKILLS</h3>
+
+            <ul class="skills-tags" aria-label="Technical Skills">
+              <li class="skill-tag">Python</li>
+              <li class="skill-tag">Django</li>
+              <li class="skill-tag">Django REST Framework</li>
+              <li class="skill-tag">SQL</li>
+              <li class="skill-tag">MySQL</li>
+              <li class="skill-tag">HTML</li>
+              <li class="skill-tag">CSS</li>
+              <li class="skill-tag">Bootstrap</li>
+              <li class="skill-tag">Git</li>
+              <li class="skill-tag">GitHub</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         SECTION 4: MY WORK PROCESS
+         ======================== -->
+    <section class="section process-section" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-left">
+            <span class="section-eyebrow">03 / METHODOLOGY</span>
+            <h2 class="section-heading">MY WORK PROCESS</h2>
+          </div>
+          <p class="section-lead">
+            A structured, five-stage workflow from initial problem understanding to continuous
+            refinement.
+          </p>
+        </div>
+
+        <div class="process-timeline" id="processTimeline">
+          <div class="timeline-track" aria-hidden="true">
+            <div class="timeline-progress" id="timelineProgress"></div>
+          </div>
+
+          <article class="process-step reveal">
+            <div class="step-marker" aria-hidden="true"></div>
+            <span class="step-num">01</span>
+            <div class="step-content">
+              <h3>01 – UNDERSTAND</h3>
+              <p>Understand the requirements and goals.</p>
+            </div>
+          </article>
+
+          <article class="process-step reveal">
+            <div class="step-marker" aria-hidden="true"></div>
+            <span class="step-num">02</span>
+            <div class="step-content">
+              <h3>02 – PLAN</h3>
+              <p>Plan the application structure and database.</p>
+            </div>
+          </article>
+
+          <article class="process-step reveal">
+            <div class="step-marker" aria-hidden="true"></div>
+            <span class="step-num">03</span>
+            <div class="step-content">
+              <h3>03 – DEVELOP</h3>
+              <p>Build the application using Python and web technologies.</p>
+            </div>
+          </article>
+
+          <article class="process-step reveal">
+            <div class="step-marker" aria-hidden="true"></div>
+            <span class="step-num">04</span>
+            <div class="step-content">
+              <h3>04 – TEST</h3>
+              <p>Test functionality and fix issues.</p>
+            </div>
+          </article>
+
+          <article class="process-step reveal">
+            <div class="step-marker" aria-hidden="true"></div>
+            <span class="step-num">05</span>
+            <div class="step-content">
+              <h3>05 – IMPROVE</h3>
+              <p>Refine the application and improve the user experience.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         SECTION 5: QUOTE PANEL
+         ======================== -->
+    <section class="quote-panel reveal" aria-label="Guiding Philosophy">
+      <div class="quote-shimmer" aria-hidden="true"></div>
+      <div class="container quote-inner">
+        <span class="quote-mark" aria-hidden="true">“</span>
+        <blockquote class="quote-text">
+          Good technology is not just about writing code. It's about solving real problems.
+        </blockquote>
+        <span class="quote-rule" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <!-- ========================
+         SECTION 6: CONTACT / LET'S CONNECT
+         ======================== -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <span class="section-eyebrow">04 / LET'S CONNECT</span>
+          <h2 class="contact-heading">LET'S BUILD SOMETHING TOGETHER</h2>
+
+          <ul class="contact-links">
+            <li>
+              <a href="mailto:anjusha252@gmail.com" class="contact-row">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="m3 7 9 6 9-6" />
+                  </svg>
+                </span>
+                <span class="contact-detail">
+                  <span class="contact-label">EMAIL</span>
+                  <span class="contact-value">anjusha252@gmail.com</span>
+                </span>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://github.com/anjusha25"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-row"
+              >
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                  </svg>
+                </span>
+                <span class="contact-detail">
+                  <span class="contact-label">GITHUB</span>
+                  <span class="contact-value">github.com/anjusha25</span>
+                </span>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.linkedin.com/in/anjusha-b-s"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-row"
+              >
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                  </svg>
+                </span>
+                <span class="contact-detail">
+                  <span class="contact-label">LINKEDIN</span>
+                  <span class="contact-value">linkedin.com/in/anjusha-b-s</span>
+                </span>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+
+            <li>
+              <div class="contact-row contact-row-static">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10Z" />
+                    <circle cx="12" cy="11" r="2.2" />
+                  </svg>
+                </span>
+                <span class="contact-detail">
+                  <span class="contact-label">LOCATION</span>
+                  <span class="contact-value">Trivandrum, Kerala, India</span>
+                </span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Editorial Developer Workspace Illustration -->
+        <div class="contact-illustration reveal" aria-hidden="true">
+          <div class="workspace-frame">
+            <svg class="workspace-svg" viewBox="0 0 460 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="lampGlow" cx="50%" cy="35%" r="55%">
+                  <stop offset="0%" stop-color="#D71920" stop-opacity="0.32" />
+                  <stop offset="100%" stop-color="#8B0000" stop-opacity="0" />
+                </radialGradient>
+              </defs>
+
+              <!-- Ambient Glow -->
+              <circle cx="230" cy="150" r="155" fill="url(#lampGlow)" />
+
+              <!-- Desk Surface -->
+              <line x1="36" y1="286" x2="424" y2="286" stroke="rgba(255,255,255,0.22)" stroke-width="2" />
+              <line x1="66" y1="296" x2="394" y2="296" stroke="rgba(215,25,32,0.4)" stroke-width="1" />
+
+              <!-- Architectural Desk Lamp -->
+              <path d="M92 286V224L124 148L162 128" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <polygon points="154,116 184,126 174,142 146,132" fill="#D71920" />
+              <rect x="76" y="280" width="32" height="6" rx="2" fill="#FFFFFF" />
+
+              <!-- Main Monitor -->
+              <rect x="148" y="102" width="210" height="136" rx="8" fill="#111111" stroke="rgba(255,255,255,0.28)" stroke-width="2" />
+              <rect x="160" y="114" width="186" height="112" rx="4" fill="#080808" stroke="rgba(215,25,32,0.45)" stroke-width="1" />
+
+              <!-- Monitor Stand -->
+              <rect x="242" y="238" width="22" height="36" fill="#1b1b1b" />
+              <rect x="212" y="274" width="82" height="12" rx="3" fill="#222222" />
+
+              <!-- Code Editor UI Inside Monitor -->
+              <circle cx="172" cy="126" r="3" fill="#D71920" />
+              <circle cx="182" cy="126" r="3" fill="rgba(255,255,255,0.35)" />
+              <circle cx="192" cy="126" r="3" fill="rgba(255,255,255,0.2)" />
+
+              <!-- Code Lines -->
+              <rect x="172" y="142" width="54" height="5" rx="2" fill="#D71920" />
+              <rect x="234" y="142" width="68" height="5" rx="2" fill="rgba(255,255,255,0.65)" />
+              <rect x="184" y="156" width="88" height="4" rx="2" fill="rgba(255,255,255,0.32)" />
+              <rect x="184" y="168" width="112" height="4" rx="2" fill="rgba(255,255,255,0.24)" />
+              <rect x="184" y="180" width="70" height="4" rx="2" fill="#D71920" fill-opacity="0.85" />
+              <rect x="172" y="196" width="44" height="4" rx="2" fill="rgba(255,255,255,0.48)" />
+              <rect x="224" y="196" width="94" height="4" rx="2" fill="rgba(255,255,255,0.2)" />
+              <rect x="172" y="210" width="62" height="4" rx="2" fill="rgba(255,255,255,0.3)" />
+
+              <!-- Minimal Keyboard -->
+              <rect x="186" y="278" width="134" height="8" rx="3" fill="rgba(255,255,255,0.18)" />
+
+              <!-- Coffee Mug -->
+              <rect x="372" y="252" width="26" height="34" rx="4" fill="#111111" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" />
+              <path d="M398 260H405C408 260 410 263 410 267V273C410 277 408 280 405 280H398" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" />
+              <path d="M380 242C380 236 385 236 385 230M389 242C389 236 394 236 394 230" stroke="#D71920" stroke-width="1.4" stroke-linecap="round" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================
+       FOOTER
+       ======================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear">2026</span> ANJUSHA B S. ALL RIGHTS RESERVED.</p>
+      <a href="#hero" class="footer-top">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
